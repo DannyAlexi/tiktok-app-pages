@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Authorizing…</title>
+<style>body{font-family:system-ui,Arial;max-width:480px;margin:80px auto;text-align:center;color:#1a1a2e}</style></head>
+<body><h2>Завершаю авторизацию…</h2><p>Можно закрыть эту вкладку через секунду.</p>
+<script>
+  // отражаем ?code=...&state=... на локальный ловец скрипта
+  var q = window.location.search || "";
+  window.location.replace("http://localhost:8724/callback" + q);
+</script></body></html>
